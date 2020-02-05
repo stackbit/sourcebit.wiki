@@ -7,7 +7,7 @@ Plugins are CommonJS modules with the following exports:
 The name of the plugin. Should match the `name` property of the module's `package.json`.
 
 <details>
-  <summary><em>Example</em></summary>
+  <summary><em>✏️ Example</em></summary>
 
 ```js
 const pkg = require('./package.json')
@@ -28,7 +28,7 @@ The options expected by the plugin. Each key represents an option. Values are ob
 - `runtimeParameter` (String): The name of a runtime parameter (e.g. CLI parameter) to read the value from. When present, the value of the parameter overrides any value defined in the configuration file.
 
 <details>
-  <summary><em>Example</em></summary>
+  <summary><em>✏️ Example</em></summary>
 
 ```js
 module.exports.options = {
@@ -79,7 +79,7 @@ In source plugins, this method typically contains any asynchronous logic require
 Also, if the plugin is expected to poll for changes (e.g. when the `--watch` flag is used), this is where the polling mechanism should be initialized. Whenever the plugin detects a change, it should call the `refresh` method to inform the core application and the other plugins that there is new content.
 
 <details>
-  <summary><em>Example</em></summary>
+  <summary><em>✏️ Example</em></summary>
 
 ```js
 module.exports.bootstrap = async ({
@@ -164,7 +164,7 @@ In source plugins, this method typically retrieves the objects and models from t
 In target plugins, this method can be used to write files. This can be done by appending objects to the `files` data bucket.
 
 <details>
-  <summary><em>Example</em></summary>
+  <summary><em>✏️ Example</em></summary>
 
 ```js
 module.exports.transform = ({
@@ -238,7 +238,7 @@ It receives a single parameter, which is an object with the following properties
 - `setSetupContext` (Function): A function for setting the context object that is shared between all the plugins during the setup process.
 
 <details>
-  <summary><em>Example</em></summary>
+  <summary><em>✏️ Example</em></summary>
 
 ```js
 module.exports.getSetup = ({
@@ -298,7 +298,7 @@ It receives a single parameter, which is an object with the following properties
 - `setSetupContext` (Function): A function for setting the context object that is shared between all the plugins during the setup process.                   
 
 <details>
-  <summary><em>Example</em></summary>
+  <summary><em>✏️ Example</em></summary>
 
 ```js
 module.exports.getOptionsFromSetup = ({
