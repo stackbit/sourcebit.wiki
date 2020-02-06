@@ -2,9 +2,7 @@ Imagine an assembly line with different conveyor belts. Throughout the length of
 
 That assembly line is Sourcebit. The conveyor belts are _data buckets_ and the factory workers are plugins.
 
-[![Diagram of data flow between plugins](https://user-images.githubusercontent.com/4162329/73833982-ccb88280-4802-11ea-8320-10538296e33b.png)](https://user-images.githubusercontent.com/4162329/73833982-ccb88280-4802-11ea-8320-10538296e33b.png)
-
-_(Click to expand)_
+![Diagram of data flow between plugins](https://user-images.githubusercontent.com/4162329/73956423-d8886f80-48fc-11ea-8b6a-e3e432155843.png)
 
 ## Core data buckets
 
