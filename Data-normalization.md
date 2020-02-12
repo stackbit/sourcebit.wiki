@@ -67,3 +67,13 @@ Additionally, all content fields should be placed at the root level of the entry
   ```
 
 > 💡 For data sources that don't have the concept of a unique ID for each entry, you're advised to auto-generate one using a package like https://www.npmjs.com/package/uuid.
+
+### Assets
+
+Asset objects are subject to an additional normalization routine. The structure of the objects will be changed so that they contain only the following properties:
+
+- `contentType` (String): The MIME type describing the asset type
+- `fileName` (String): The name of the original file
+- `url` (String): The full asset URL
+
+A `__metadata` block will still be added, but the value of the `modelName` property will be set to `__asset`.
