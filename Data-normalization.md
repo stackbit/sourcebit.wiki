@@ -6,6 +6,7 @@ Products like content management systems typically have the concept of models or
 
 | Property             | Type   | Description                                                 | Example                       |
 | -------------------- | ------ | ----------------------------------------------------------- | ----------------------------- |
+| `id`             | String | A unique ID that identifies the object | `123456789` |
 | `source`             | String | The name of the source plugin as used in its `package.json` | `sourcebit-source-contentful` |
 | `modelName`          | String | The ID or machine-friendly name of the model                | `blog`                        |
 | `modelLabel`         | String | The human-friendly name of the model                        | `Blog Posts`                  |
@@ -51,10 +52,10 @@ Additionally, all content fields should be placed at the root level of the entry
 
   ```json
   {
-    "id": "123456789",
     "title": "Normalizing entries",
     "subtitle": "Because normal is good",
     "__metadata": {
+      "id": "123456789",
       "source": "source-source-contentful",
       "modelName": "blog",
       "modelLabel": "Blog posts",
