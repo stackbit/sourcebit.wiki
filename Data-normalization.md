@@ -71,7 +71,7 @@ Additionally, all content fields should be placed at the root level of the entry
 
 ### Assets
 
-Asset objects are subject to an additional normalization routine. The structure of the objects will be changed so that they contain only the following properties:
+Asset objects are subject to an additional normalization routine. The structure of the objects will be changed so that they **always** contain the following properties, in addition to any user-defined properties if the source supports it:
 
 - `contentType` (String): The MIME type describing the asset type
 - `fileName` (String): The name of the original file
