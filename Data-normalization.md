@@ -6,7 +6,7 @@ Products like content management systems typically have the concept of models or
 
 | Property             | Type   | Description                                                 | Example                       |
 | -------------------- | ------ | ----------------------------------------------------------- | ----------------------------- |
-| `id`             | String | A unique ID that identifies the object | `123456789` |
+| `fieldNames`             | Array<String> | An array containing the names of the model fields | `['title', 'subtitle', 'author']` |
 | `source`             | String | The name of the source plugin as used in its `package.json` | `sourcebit-source-contentful` |
 | `modelName`          | String | The ID or machine-friendly name of the model                | `blog`                        |
 | `modelLabel`         | String | The human-friendly name of the model                        | `Blog Posts`                  |
@@ -21,6 +21,7 @@ The `objects` data bucket contains all entries coming from the various data sour
 
 | Property             | Type   | Description                                                 | Example                       |
 | -------------------- | ------ | ----------------------------------------------------------- | ----------------------------- |
+| `id`             | String | A unique identifier for the object | `123456789` |
 | `source`             | String | The name of the source plugin as used in its `package.json` | `sourcebit-source-contentful` |
 | `modelName`          | String | The ID or machine-friendly name of the model                | `blog`                        |
 | `modelLabel`         | String | The human-friendly name of the model                        | `Blog Posts`                  |
@@ -29,7 +30,7 @@ The `objects` data bucket contains all entries coming from the various data sour
 | `createdAt`          | String | The ISO 8601 representation of the entry's creation date    | `2011-10-05T14:48:00.000Z`    |
 | `updatedAt`          | String | The ISO 8601 representation of the entry's last update date | `2011-10-05T15:30:00.000Z`    |
 
-Additionally, all content fields should be placed at the root level of the entry object with the ID field named `id`.
+All content fields should be placed at the root level of the entry object.
 
 - 🚫
 
