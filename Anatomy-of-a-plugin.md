@@ -1,3 +1,5 @@
+**For a complete step-by-step guide to building a Sourcebit plugin, check out our tutorial at: <https://www.stackbit.com/blog/sourcebit-plugin/>**
+
 Imagine an assembly line with different conveyor belts. Throughout the length of the assembly line are factory workers, who can place, remove and modify items from any of the conveyor belts. Workers can even terminate any of the existing conveyor belts or start new ones, if they want.
 
 That assembly line is Sourcebit. The conveyor belts are _data buckets_ and the factory workers are plugins.
